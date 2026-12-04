@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block conteudo %}
+  <section class="capa">
+    <p class="selo">Guia para quem quer começar</p>
+    <h1>São mais de mil episódios.<br>Comece por aqui.</h1>
+    <p class="chamada">
+      One Piece assusta pelo tamanho. Este site mostra quem é quem,
+      em que ordem as sagas acontecem e quais episódios dá para pular
+      sem perder nada da história.
+    </p>
+    <div class="botoes">
+      <a class="botao" href="{{ url_for('listar_sagas') }}">
+        Ver a ordem das sagas
+      </a>
+      <a class="botao secundario" href="{{ url_for('quiz') }}">
+        Testar o que eu sei
+      </a>
+    </div>
+  </section>
+
+  <section class="numeros">
+    <div><strong>{{ total_de_personagens }}</strong><span>personagens</span></div>
+    <div><strong>{{ total_de_sagas }}</strong><span>sagas</span></div>
+    <div><strong>1</strong><span>tesouro</span></div>
+  </section>
+
+  <section>
+    <h2>A tripulação principal</h2>
+    <div class="grade">
+      {% for pessoa in destaques %}
+        {% include "_cartao.html" %}
+      {% endfor %}
+    </div>
+    <p class="mais">
+      <a href="{{ url_for('listar_personagens') }}">
+        Ver todos os personagens &rarr;
+      </a>
+    </p>
+  </section>
+{% endblock %}

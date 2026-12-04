@@ -1,0 +1,301 @@
+/* Rota do Mugiwara — folha de estilo única do site.
+   As cores ficam todas aqui em cima, para trocar num lugar só. */
+
+:root {
+  --mar-fundo: #0b1b2b;
+  --mar-claro: #12293f;
+  --borda: #1e3e5c;
+  --texto: #eaf1f7;
+  --texto-fraco: #9fb4c7;
+  --palha: #f2c14e;
+  --vermelho: #e23b2e;
+  --cor: var(--palha); /* cada cartão troca esta cor */
+  --fonte: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--mar-fundo);
+  background-image:
+    radial-gradient(900px 400px at 80% -10%, #1b3f5e 0%, transparent 70%);
+  color: var(--texto);
+  font-family: var(--fonte);
+  line-height: 1.6;
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+h1, h2, h3 { line-height: 1.2; margin: 0 0 12px; }
+h1 { font-size: 2.1rem; }
+h2 { font-size: 1.5rem; margin-top: 40px; }
+p { margin: 0 0 12px; }
+a { color: var(--palha); }
+
+/* ---------- topo e rodapé ---------- */
+
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  background: #081522;
+  border-bottom: 2px solid var(--vermelho);
+}
+
+.marca {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.chapeu { color: var(--palha); }
+
+.topo nav a {
+  margin-left: 18px;
+  color: var(--texto-fraco);
+  text-decoration: none;
+}
+
+.topo nav a:hover { color: var(--palha); }
+
+.rodape {
+  border-top: 1px solid var(--borda);
+  color: var(--texto-fraco);
+  font-size: .85rem;
+  padding: 20px;
+  text-align: center;
+}
+
+.rodape code { color: var(--palha); }
+
+/* ---------- blocos de texto ---------- */
+
+.selo {
+  color: var(--palha);
+  font-size: .8rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.capa { padding: 36px 0 24px; }
+.capa h1 { font-size: clamp(2rem, 6vw, 3.1rem); }
+.chamada { color: var(--texto-fraco); max-width: 60ch; }
+
+.botoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+
+.botao {
+  display: inline-block;
+  background: var(--vermelho);
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 11px 22px;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover { filter: brightness(1.12); }
+
+.botao.secundario {
+  background: transparent;
+  color: var(--palha);
+  border: 1px solid var(--palha);
+}
+
+.numeros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 28px 0 8px;
+}
+
+.numeros div {
+  flex: 1 1 140px;
+  background: var(--mar-claro);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+.numeros strong {
+  display: block;
+  color: var(--palha);
+  font-size: 1.8rem;
+}
+
+.numeros span { color: var(--texto-fraco); font-size: .85rem; }
+
+.mais { margin-top: 20px; }
+.contagem, .vazio { color: var(--texto-fraco); }
+
+/* ---------- cartões de personagem ---------- */
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.cartao {
+  display: block;
+  background: var(--mar-claro);
+  border: 1px solid var(--borda);
+  border-left: 5px solid var(--cor);
+  border-radius: 12px;
+  padding: 16px;
+  color: var(--texto);
+  text-decoration: none;
+}
+
+.cartao:hover { background: #17344e; transform: translateY(-2px); }
+.cartao h3 { margin: 4px 0 2px; }
+
+.funcao {
+  color: var(--cor);
+  font-size: .75rem;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+
+.epiteto { color: var(--texto-fraco); font-style: italic; }
+.epiteto.grande { font-size: 1.15rem; }
+.recompensa { color: var(--palha); font-weight: 700; margin: 0; }
+.recompensa small { color: var(--texto-fraco); font-weight: 400; }
+
+/* ---------- filtros ---------- */
+
+.filtros { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+
+.filtros input, .filtros select, .filtros button {
+  background: var(--mar-claro);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  color: var(--texto);
+  font: inherit;
+  padding: 10px 12px;
+}
+
+.filtros input { flex: 1 1 240px; }
+.filtros button { background: var(--palha); color: #20150a; font-weight: 600; }
+
+/* ---------- ficha de um personagem ---------- */
+
+.ficha {
+  background: var(--mar-claro);
+  border: 1px solid var(--borda);
+  border-top: 5px solid var(--cor);
+  border-radius: 14px;
+  padding: 26px;
+}
+
+.ficha .resumo { margin-top: 16px; max-width: 65ch; }
+
+.dados {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  margin: 24px 0 0;
+}
+
+.dados dt {
+  color: var(--texto-fraco);
+  font-size: .75rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.dados dd { margin: 2px 0 0; font-weight: 600; }
+
+/* ---------- linha do tempo das sagas ---------- */
+
+.linha-do-tempo { list-style: none; margin: 24px 0 0; padding: 0; }
+
+.linha-do-tempo li {
+  display: flex;
+  gap: 16px;
+  padding-bottom: 18px;
+  position: relative;
+}
+
+.linha-do-tempo li::before {
+  content: "";
+  position: absolute;
+  left: 17px;
+  top: 38px;
+  bottom: 0;
+  width: 2px;
+  background: var(--borda);
+}
+
+.linha-do-tempo li:last-child::before { display: none; }
+
+.marco {
+  flex: 0 0 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--vermelho);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.caixa-saga {
+  flex: 1;
+  background: var(--mar-claro);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+
+.caixa-saga h2 { margin: 0 0 4px; font-size: 1.25rem; }
+.episodios { color: var(--palha); font-weight: 600; font-size: .9rem; }
+.pular { color: var(--texto-fraco); font-size: .9rem; margin: 10px 0 0; }
+
+/* ---------- quiz ---------- */
+
+.quiz fieldset {
+  background: var(--mar-claro);
+  border: 1px solid var(--borda);
+  border-radius: 12px;
+  margin: 0 0 14px;
+  padding: 16px 18px;
+}
+
+.quiz legend { color: var(--palha); font-weight: 700; padding: 0 6px; }
+.quiz label { display: block; padding: 5px 0; cursor: pointer; }
+.quiz input { margin-right: 8px; }
+
+.placar { text-align: center; padding: 20px 0; }
+.placar h1 { color: var(--palha); font-size: 3rem; }
+.placar .chamada { margin: 0 auto; }
+.recorde { color: var(--texto-fraco); font-size: .9rem; }
+
+.gabarito { list-style: none; margin: 24px 0 0; padding: 0; }
+
+.gabarito li {
+  background: var(--mar-claro);
+  border: 1px solid var(--borda);
+  border-left: 5px solid var(--vermelho);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  padding: 14px 16px;
+}
+
+.gabarito li.certo { border-left-color: #35b57f; }
+.gabarito .pergunta { font-weight: 600; }
+.gabarito p { margin: 0 0 4px; font-size: .92rem; }

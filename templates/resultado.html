@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block titulo %}Resultado — Rota do Mugiwara{% endblock %}
+
+{% block conteudo %}
+  <section class="placar">
+    <p class="selo">Resultado</p>
+    <h1>{{ acertos }} de {{ total }}</h1>
+    {% if acertos == total %}
+      <p class="chamada">Gabaritou. Você já pode virar capitão.</p>
+    {% elif acertos >= total // 2 %}
+      <p class="chamada">Nada mal para um novato do East Blue.</p>
+    {% else %}
+      <p class="chamada">Assista mais uns episódios e volte aqui.</p>
+    {% endif %}
+    <p class="recorde">Seu melhor resultado até agora: {{ recorde }}.</p>
+  </section>
+
+  <ul class="gabarito">
+    {% for item in detalhes %}
+      <li class="{{ 'certo' if item.acertou else 'errado' }}">
+        <p class="pergunta">{{ item.pergunta }}</p>
+        <p>Você marcou: <strong>{{ item.marcada }}</strong></p>
+        {% if not item.acertou %}
+          <p>Resposta certa: <strong>{{ item.correta }}</strong></p>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+
+  <p class="mais">
+    <a href="{{ url_for('quiz') }}">Tentar de novo &rarr;</a>
+  </p>
+{% endblock %}

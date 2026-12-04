@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Rota do Mugiwara{% endblock %}</title>
+  <link rel="stylesheet"
+        href="{{ url_for('static', filename='css/estilo.css') }}">
+</head>
+<body>
+
+  <header class="topo">
+    <a class="marca" href="{{ url_for('inicio') }}">
+      <span class="chapeu">&#9784;</span> Rota do Mugiwara
+    </a>
+    <nav>
+      <a href="{{ url_for('listar_personagens') }}">Personagens</a>
+      <a href="{{ url_for('listar_sagas') }}">Sagas</a>
+      <a href="{{ url_for('quiz') }}">Quiz</a>
+    </nav>
+  </header>
+
+  <main>
+    {% block conteudo %}{% endblock %}
+  </main>
+
+  <footer class="rodape">
+    <p>
+      Projeto final do curso Python Pro &middot; feito com Flask.
+      Os dados ficam na pasta <code>dados/</code> e podem ser editados.
+    </p>
+  </footer>
+
+</body>
+</html>

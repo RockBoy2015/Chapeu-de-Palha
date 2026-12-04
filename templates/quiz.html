@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block titulo %}Quiz — Rota do Mugiwara{% endblock %}
+
+{% block conteudo %}
+  <h1>Quiz</h1>
+  <p class="chamada">
+    {{ perguntas|length }} perguntas. Responda todas e clique em corrigir.
+  </p>
+
+  <form method="post" class="quiz">
+    {% for questao in perguntas %}
+      {# guarda o número da pergunta: dentro do laço de baixo,
+         loop.index0 passaria a ser o número da opção #}
+      {% set numero = loop.index0 %}
+      <fieldset>
+        <legend>{{ loop.index }}. {{ questao.pergunta }}</legend>
+        {% for opcao in questao.opcoes %}
+          <label>
+            <input type="radio" name="{{ numero }}" value="{{ opcao }}">
+            {{ opcao }}
+          </label>
+        {% endfor %}
+      </fieldset>
+    {% endfor %}
+    <button type="submit" class="botao">Corrigir</button>
+  </form>
+{% endblock %}

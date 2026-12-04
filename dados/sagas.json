@@ -1,0 +1,79 @@
+[
+  {
+    "id": "east-blue",
+    "nome": "East Blue",
+    "episodios": "1 a 61",
+    "mar": "East Blue",
+    "resumo": "O começo de tudo. Luffy sai de casa sozinho e junta, um a um, Zoro, Nami, Usopp e Sanji. Cada ilha apresenta um companheiro e o motivo dele embarcar."
+  },
+  {
+    "id": "alabasta",
+    "nome": "Alabasta",
+    "episodios": "62 a 135",
+    "mar": "Grand Line",
+    "resumo": "A tripulação entra na Grand Line e cai no meio de uma guerra civil armada por um Corsário. É aqui que Chopper e Robin aparecem."
+  },
+  {
+    "id": "skypiea",
+    "nome": "Skypiea",
+    "episodios": "136 a 206",
+    "mar": "Céu",
+    "resumo": "O navio é lançado para uma ilha no céu, com um deus autoproclamado e uma cidade de ouro. Muita gente acha lenta, mas ela planta coisas que só voltam centenas de episódios depois."
+  },
+  {
+    "id": "water-7",
+    "nome": "Water 7 e Enies Lobby",
+    "episodios": "207 a 325",
+    "mar": "Grand Line",
+    "resumo": "A melhor saga para muita gente. O bando quase se desfaz, o Going Merry chega ao fim e a tripulação declara guerra ao Governo Mundial por causa da Robin."
+  },
+  {
+    "id": "thriller-bark",
+    "nome": "Thriller Bark",
+    "episodios": "326 a 384",
+    "mar": "Grand Line",
+    "resumo": "Um navio-ilha assombrado, sombras roubadas e a entrada do Brook. Fecha com uma das cenas mais lembradas do Zoro."
+  },
+  {
+    "id": "guerra-do-topo",
+    "nome": "Guerra do Topo",
+    "episodios": "385 a 516",
+    "mar": "Grand Line",
+    "resumo": "A tripulação é separada, Luffy invade a maior prisão do mundo e a história desemboca na guerra entre a Marinha e o Barba Branca. É o ponto em que a série muda de tom."
+  },
+  {
+    "id": "ilha-dos-homens-peixe",
+    "nome": "Ilha dos Homens-Peixe",
+    "episodios": "517 a 574",
+    "mar": "Novo Mundo",
+    "resumo": "Depois de dois anos treinando, o bando se reúne e desce para o fundo do mar. A saga trata de racismo e de ódio herdado entre povos."
+  },
+  {
+    "id": "dressrosa",
+    "nome": "Dressrosa",
+    "episodios": "575 a 746",
+    "mar": "Novo Mundo",
+    "resumo": "Aliança com o Law contra o Doflamingo, numa ilha inteira construída em cima de uma mentira. É longa e tem muita gente em cena ao mesmo tempo."
+  },
+  {
+    "id": "whole-cake",
+    "nome": "Zou e Whole Cake Island",
+    "episodios": "747 a 889",
+    "mar": "Novo Mundo",
+    "resumo": "Sanji é levado de volta para a família que ele abandonou, e o resgate vira um confronto com a Imperatriz Big Mom. Muita coisa sobre o passado do cozinheiro."
+  },
+  {
+    "id": "wano",
+    "nome": "País de Wano",
+    "episodios": "890 a 1085",
+    "mar": "Novo Mundo",
+    "resumo": "A saga mais longa do anime: um país fechado, dois Imperadores de uma vez e as respostas sobre a fruta do Luffy. É também a de melhor animação."
+  },
+  {
+    "id": "egghead",
+    "nome": "Egghead",
+    "episodios": "1086 em diante",
+    "mar": "Novo Mundo",
+    "resumo": "A saga final. Uma ilha do futuro, o cientista Vegapunk e o passado do mundo começando a vir à tona."
+  }
+]

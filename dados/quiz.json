@@ -1,0 +1,42 @@
+[
+  {
+    "pergunta": "Qual é o sonho do Luffy?",
+    "opcoes": ["Ser o Rei dos Piratas", "Achar o All Blue", "Ser o maior espadachim", "Desenhar o mapa do mundo"],
+    "resposta": "Ser o Rei dos Piratas"
+  },
+  {
+    "pergunta": "Com quantas espadas o Zoro luta?",
+    "opcoes": ["Uma", "Duas", "Três", "Quatro"],
+    "resposta": "Três"
+  },
+  {
+    "pergunta": "Qual é a função da Nami na tripulação?",
+    "opcoes": ["Navegadora", "Médica", "Arqueóloga", "Atiradora"],
+    "resposta": "Navegadora"
+  },
+  {
+    "pergunta": "Qual foi o primeiro navio dos Chapéus de Palha?",
+    "opcoes": ["Thousand Sunny", "Going Merry", "Red Force", "Moby Dick"],
+    "resposta": "Going Merry"
+  },
+  {
+    "pergunta": "Que animal o Chopper era antes de comer a fruta?",
+    "opcoes": ["Uma rena", "Um urso", "Um cachorro", "Um guaxinim"],
+    "resposta": "Uma rena"
+  },
+  {
+    "pergunta": "Quem deu o chapéu de palha ao Luffy?",
+    "opcoes": ["Shanks", "Garp", "Ace", "Barba Branca"],
+    "resposta": "Shanks"
+  },
+  {
+    "pergunta": "Por que o Sanji só luta com as pernas?",
+    "opcoes": ["Para proteger as mãos de cozinheiro", "Porque não sabe socar", "Por causa de um juramento", "Porque perdeu os braços"],
+    "resposta": "Para proteger as mãos de cozinheiro"
+  },
+  {
+    "pergunta": "O que a Robin consegue fazer com a fruta dela?",
+    "opcoes": ["Fazer nascer braços em qualquer lugar", "Virar fumaça", "Ler mentes", "Controlar a areia"],
+    "resposta": "Fazer nascer braços em qualquer lugar"
+  }
+]

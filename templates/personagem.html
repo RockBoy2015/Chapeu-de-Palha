@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block titulo %}{{ pessoa.nome }} — Rota do Mugiwara{% endblock %}
+
+{% block conteudo %}
+  <article class="ficha" style="--cor: {{ pessoa.cor }}">
+    <p class="selo">{{ pessoa.tripulacao }}</p>
+    <h1>{{ pessoa.nome }}</h1>
+    <p class="epiteto grande">"{{ pessoa.epiteto }}"</p>
+
+    <p class="resumo">{{ pessoa.resumo }}</p>
+
+    <dl class="dados">
+      <div><dt>Função</dt><dd>{{ pessoa.funcao }}</dd></div>
+      <div><dt>Fruta do diabo</dt><dd>{{ pessoa.fruta }}</dd></div>
+      <div><dt>Recompensa</dt><dd>{{ pessoa.recompensa }} berries</dd></div>
+      <div><dt>Apareceu em</dt><dd>{{ pessoa.entrada }}</dd></div>
+    </dl>
+
+    <p class="mais">
+      <a href="{{ url_for('listar_personagens') }}">
+        &larr; Voltar para a lista
+      </a>
+    </p>
+  </article>
+{% endblock %}

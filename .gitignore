@@ -1,0 +1,15 @@
+# Chaves e segredos — nunca sobem para o GitHub
+.env
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Arquivos que o Python gera sozinho
+__pycache__/
+*.pyc
+
+# Lixo do sistema e do editor
+.vscode/
+.DS_Store
+Thumbs.db

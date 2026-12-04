@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block titulo %}Página não encontrada{% endblock %}
+
+{% block conteudo %}
+  <section class="capa">
+    <p class="selo">Erro 404</p>
+    <h1>Essa ilha não está no mapa.</h1>
+    <p class="chamada">
+      O endereço que você tentou abrir não existe neste site.
+    </p>
+    <p class="botoes">
+      <a class="botao" href="{{ url_for('inicio') }}">Voltar ao início</a>
+    </p>
+  </section>
+{% endblock %}

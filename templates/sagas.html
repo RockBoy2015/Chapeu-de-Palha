@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block titulo %}Sagas — Rota do Mugiwara{% endblock %}
+
+{% block conteudo %}
+  <h1>A ordem das sagas</h1>
+  <p class="chamada">
+    De cima para baixo, na ordem em que acontecem. A última linha de
+    cada saga diz o que é filler, ou seja, história inventada só para
+    o anime, que dá para pular sem perder nada.
+  </p>
+
+  <ol class="linha-do-tempo">
+    {% for saga in sagas %}
+      <li>
+        <div class="marco">{{ loop.index }}</div>
+        <div class="caixa-saga">
+          <h2>{{ saga.nome }}</h2>
+          <p class="episodios">
+            Episódios {{ saga.episodios }} &middot; {{ saga.mar }}
+          </p>
+          <p>{{ saga.resumo }}</p>
+          <p class="pular">{{ saga.pode_pular }}</p>
+        </div>
+      </li>
+    {% endfor %}
+  </ol>
+{% endblock %}
