@@ -1,42 +1,82 @@
 [
   {
-    "pergunta": "Qual é o sonho do Luffy?",
-    "opcoes": ["Ser o Rei dos Piratas", "Achar o All Blue", "Ser o maior espadachim", "Desenhar o mapa do mundo"],
-    "resposta": "Ser o Rei dos Piratas"
+    "pergunta": "Qual é a principal habilidade que o corpo de Luffy ganhou ao comer sua fruta?",
+    "opcoes": ["Virar fogo", "Esticar como borracha", "Ficar invisível", "Controlar o gelo"],
+    "resposta": "Esticar como borracha"
   },
   {
-    "pergunta": "Com quantas espadas o Zoro luta?",
-    "opcoes": ["Uma", "Duas", "Três", "Quatro"],
-    "resposta": "Três"
+    "pergunta": "Qual é a grande fraqueza de qualquer pessoa que come uma Akuma no Mi?",
+    "opcoes": ["Não pode comer carne", "Perde as forças na água do mar e não consegue nadar", "Fica fraca durante a noite", "Não pode usar espadas"],
+    "resposta": "Perde as forças na água do mar e não consegue nadar"
   },
   {
-    "pergunta": "Qual é a função da Nami na tripulação?",
-    "opcoes": ["Navegadora", "Médica", "Arqueóloga", "Atiradora"],
-    "resposta": "Navegadora"
+    "pergunta": "Qual é o nome do irmão de consideração de Luffy que morreu na Guerra de Marineford?",
+    "opcoes": ["Sabo", "Trafalgar Law", "Portgas D. Ace", "Marco"],
+    "resposta": "Portgas D. Ace"
   },
   {
-    "pergunta": "Qual foi o primeiro navio dos Chapéus de Palha?",
-    "opcoes": ["Thousand Sunny", "Going Merry", "Red Force", "Moby Dick"],
-    "resposta": "Going Merry"
+    "pergunta": "Qual é o nome do segundo navio dos Chapéus de Palha, construído por Franky?",
+    "opcoes": ["Thousand Sunny", "Oro Jackson", "Polar Tang", "Victoria Punk"],
+    "resposta": "Thousand Sunny"
   },
   {
-    "pergunta": "Que animal o Chopper era antes de comer a fruta?",
-    "opcoes": ["Uma rena", "Um urso", "Um cachorro", "Um guaxinim"],
-    "resposta": "Uma rena"
+    "pergunta": "Quem é o pai biológico de Monkey D. Luffy?",
+    "opcoes": ["Monkey D. Garp", "Gol D. Roger", "Shanks", "Monkey D. Dragon"],
+    "resposta": "Monkey D. Dragon"
   },
   {
-    "pergunta": "Quem deu o chapéu de palha ao Luffy?",
-    "opcoes": ["Shanks", "Garp", "Ace", "Barba Branca"],
-    "resposta": "Shanks"
+    "pergunta": "Em qual arco Luffy desperta o Gear 5 pela primeira vez durante a luta contra Kaido?",
+    "opcoes": ["Dressrosa", "Ilha Whole Cake", "País de Wano", "Egghead"],
+    "resposta": "País de Wano"
   },
   {
-    "pergunta": "Por que o Sanji só luta com as pernas?",
-    "opcoes": ["Para proteger as mãos de cozinheiro", "Porque não sabe socar", "Por causa de um juramento", "Porque perdeu os braços"],
-    "resposta": "Para proteger as mãos de cozinheiro"
+    "pergunta": "Qual é o verdadeiro nome da Akuma no Mi comida por Luffy?",
+    "opcoes": ["Gomu Gomu no Mi, Modelo: Elástico", "Hito Hito no Mi, Modelo: Nika", "Yami Yami no Mi", "Uta Uta no Mi"],
+    "resposta": "Hito Hito no Mi, Modelo: Nika"
   },
   {
-    "pergunta": "O que a Robin consegue fazer com a fruta dela?",
-    "opcoes": ["Fazer nascer braços em qualquer lugar", "Virar fumaça", "Ler mentes", "Controlar a areia"],
-    "resposta": "Fazer nascer braços em qualquer lugar"
+    "pergunta": "Como era chamado o grupo de sete piratas poderosos que tinham aliança oficial com o Governo Mundial antes de ser abolido?",
+    "opcoes": ["Gorosei", "CP0", "Shichibukai", "Supernovas"],
+    "resposta": "Shichibukai"
+  },
+  {
+    "pergunta": "Qual é o nome da cidade no East Blue onde Gol D. Roger nasceu e também foi executado?",
+    "opcoes": ["Vila Foosha", "Loguetown", "Shells Town", "Orange Town"],
+    "resposta": "Loguetown"
+  },
+  {
+    "pergunta": "Há quantos anos os gigantes Dorry e Brogy estavam duelando em Little Garden quando os Chapéus de Palha chegaram?",
+    "opcoes": ["50 anos", "80 anos", "100 anos", "150 anos"],
+    "resposta": "100 anos"
+  },
+  {
+    "pergunta": "Qual é o nome do lendário carpinteiro homem-peixe que construiu o Oro Jackson, o navio de Gol D. Roger?",
+    "opcoes": ["Iceburg", "Tom", "Fisher Tiger", "Den"],
+    "resposta": "Tom"
+  },
+  {
+    "pergunta": "Qual é o nome verdadeiro de Mr. 2 Bon Clay?",
+    "opcoes": ["Galdino", "Daz Bonez", "Bentham", "Babe"],
+    "resposta": "Bentham"
+  },
+  {
+    "pergunta": "Qual era o nome do médico excêntrico que acolheu Chopper e o inspirou na Ilha Drum?",
+    "opcoes": ["Dr. Hiriluk", "Dr. Vegapunk", "Dr. Hogback", "Dr. Clover"],
+    "resposta": "Dr. Hiriluk"
+  },
+  {
+    "pergunta": "Quantos Road Poneglyphs (os Poneglyphs vermelhos) são necessários para descobrir a localização exata de Laugh Tale?",
+    "opcoes": ["3", "4", "5", "7"],
+    "resposta": "4"
+  },
+  {
+    "pergunta": "Qual espada de Roronoa Zoro foi destruída em Enies Lobby pelo marinheiro Shu, usuário da fruta da ferrugem?",
+    "opcoes": ["Sandai Kitetsu", "Wado Ichimonji", "Shusui", "Yubashiri"],
+    "resposta": "Yubashiri"
+  },
+  {
+    "pergunta": "Qual é o nome da ilha natal de Edward Newgate (Barba Branca), protegida por Marco após a guerra?",
+    "opcoes": ["Ilha Sphinx", "Ilha Karai Bari", "Ilha Hachinosu", "Ilha Dawn"],
+    "resposta": "Ilha Sphinx"
   }
 ]

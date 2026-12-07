@@ -18,7 +18,25 @@ def ler_json(nome_do_arquivo):
         return json.load(arquivo)
 
 
+def formatar_recompensa(valor):
+    """Formata a recompensa para exibição limpa nos cartões e fichas."""
+    if not valor:
+        return "Recompensa desconhecida"
+    texto = str(valor).strip()
+    baixo = texto.lower()
+    if baixo in {"não possui", "nao possui", "sem recompensa"}:
+        return "Sem recompensa"
+    if "desconhecid" in baixo:
+        return "Recompensa desconhecida"
+    if "berries" in baixo:
+        return texto
+    return f"{texto} berries"
+
+
 PERSONAGENS = ler_json("personagens.json")
+for pessoa in PERSONAGENS:
+    pessoa["recompensa_formatada"] = formatar_recompensa(pessoa.get("recompensa"))
+
 SAGAS = ler_json("sagas.json")
 PERGUNTAS = ler_json("quiz.json")
 

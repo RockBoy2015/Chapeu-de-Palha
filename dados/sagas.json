@@ -1,79 +1,200 @@
 [
   {
-    "id": "east-blue",
-    "nome": "East Blue",
-    "episodios": "1 a 61",
+    "id": "romance-dawn",
+    "nome": "Romance Dawn",
     "mar": "East Blue",
-    "resumo": "O começo de tudo. Luffy sai de casa sozinho e junta, um a um, Zoro, Nami, Usopp e Sanji. Cada ilha apresenta um companheiro e o motivo dele embarcar."
+    "resumo": "O início da jornada. Luffy ganha seu chapéu de palha de Shanks, come a Gomu Gomu no Mi e parte para o mar. Ele conhece Koby, derrota Alvida e o tirano Capitão Morgan em Vila Shells, recrutando Roronoa Zoro como seu primeiro companheiro."
+  },
+  {
+    "id": "orange-town",
+    "nome": "Orange Town",
+    "mar": "East Blue",
+    "resumo": "Luffy e Zoro chegam a uma cidade tomada por Buggy, o Palhaço, um pirata que pode separar partes do próprio corpo. É aqui que Nami entra na história, inicialmente como uma ladra de piratas que aceita fazer uma aliança temporária com Luffy."
+  },
+  {
+    "id": "vila-syrup",
+    "nome": "Vila Syrup",
+    "mar": "East Blue",
+    "resumo": "Em busca de um navio de verdade, o grupo conhece Usopp, um jovem mentiroso que tenta proteger sua amiga rica, Kaya, de um plano mortal do mordomo Kuro. Após a vitória, Usopp entra para o bando e eles ganham o Going Merry."
+  },
+  {
+    "id": "baratie",
+    "nome": "Baratie",
+    "mar": "East Blue",
+    "resumo": "No restaurante flutuante Baratie, o bando conhece o cozinheiro Sanji. O local é atacado pela frota de Don Krieg, mas o grande choque do arco é a chegada de Dracule Mihawk, o melhor espadachim do mundo, que derrota Zoro e mostra o tamanho real da Grand Line."
+  },
+  {
+    "id": "arlong-park",
+    "nome": "Arlong Park",
+    "mar": "East Blue",
+    "resumo": "Nami foge com o navio e o bando descobre que ela trabalha à força para o homem-peixe Arlong para tentar comprar a liberdade de sua vila. Luffy destrói o Arlong Park, liberta a Vila Cocoyashi e Nami se torna oficialmente a navegadora da tripulação."
+  },
+  {
+    "id": "loguetown",
+    "nome": "Loguetown",
+    "mar": "East Blue",
+    "resumo": "A última ilha antes da Grand Line, onde Gol D. Roger nasceu e foi executado. Zoro compra novas espadas, o Capitão Smoker inicia sua perseguição a Luffy, Buggy tenta executá-lo na mesma plataforma de Roger e Monkey D. Dragon aparece pela primeira vez para salvá-lo."
+  },
+  {
+    "id": "cabos-gemeos",
+    "nome": "Cabos Gêmeos (Montanha Reversa)",
+    "mar": "Grand Line",
+    "resumo": "O bando sobe a Montanha Reversa e entra oficialmente na Grand Line. Lá, encontram a baleia gigante Laboon e o faroleiro Crocus, que explica como funciona o Log Pose. Também conhecem Vivi (ainda disfarçada) e agentes da organização secreta Baroque Works."
+  },
+  {
+    "id": "whisky-peak",
+    "nome": "Whisky Peak",
+    "mar": "Grand Line",
+    "resumo": "A primeira ilha parece acolhedora, mas é uma armadilha cheia de caçadores de recompensas da Baroque Works. Zoro derrota cem inimigos sozinho, a verdadeira identidade da princesa Vivi é revelada e o bando aceita ajudá-la a salvar Alabasta de Crocodile."
+  },
+  {
+    "id": "little-garden",
+    "nome": "Little Garden",
+    "mar": "Grand Line",
+    "resumo": "Uma ilha pré-histórica com dinossauros onde os gigantes de Elbaf, Dorry e Brogy, duelam há 100 anos por honra. O bando enfrenta Mr. 3 e outros agentes da Baroque Works, e Usopp passa a sonhar em conhecer a terra dos gigantes."
+  },
+  {
+    "id": "ilha-drum",
+    "nome": "Ilha Drum",
+    "mar": "Grand Line",
+    "resumo": "Com Nami gravemente doente, a tripulação busca um médico numa ilha congelada. Eles enfrentam o ex-rei tirano Wapol e conhecem a história emocionante de Tony Tony Chopper, a rena médica que entra para o bando."
   },
   {
     "id": "alabasta",
     "nome": "Alabasta",
-    "episodios": "62 a 135",
     "mar": "Grand Line",
-    "resumo": "A tripulação entra na Grand Line e cai no meio de uma guerra civil armada por um Corsário. É aqui que Chopper e Robin aparecem."
+    "resumo": "O clímax da primeira grande saga na Grand Line. Luffy reencontra seu irmão Ace, e o bando enfrenta os oficiais da Baroque Works para impedir uma guerra civil armada por Sir Crocodile. Após a vitória, Vivi fica no reino e Nico Robin entra para a tripulação."
+  },
+  {
+    "id": "jaya",
+    "nome": "Jaya",
+    "mar": "Grand Line",
+    "resumo": "O Log Pose aponta para o céu. Em Mock Town, Luffy conhece Barba Negra sem saber quem ele é, derrota Bellamy com um único soco e ajuda Mont Blanc Cricket a descobrir como usar a corrente marítima Knock Up Stream para subir até a ilha do céu."
   },
   {
     "id": "skypiea",
     "nome": "Skypiea",
-    "episodios": "136 a 206",
     "mar": "Céu",
-    "resumo": "O navio é lançado para uma ilha no céu, com um deus autoproclamado e uma cidade de ouro. Muita gente acha lenta, mas ela planta coisas que só voltam centenas de episódios depois."
+    "resumo": "A 10 mil metros de altura, o bando cai no meio de uma guerra de 400 anos entre os habitantes do céu e a tribo Shandia, todos oprimidos pelo tirano Enel e seus poderes de relâmpago. Luffy vence Enel, toca o Sino Dourado e o bando encontra vestígios de Gol D. Roger."
+  },
+  {
+    "id": "long-ring-long-land",
+    "nome": "Long Ring Long Land",
+    "mar": "Grand Line",
+    "resumo": "O bando disputa o Davy Back Fight, uma competição pirata cheia de trapaças contra Foxy, o Raposa Prateada. O clima leve termina de repente com a chegada do Almirante Aokiji, que congela Robin e Luffy com facilidade, mostrando a força real da Marinha."
   },
   {
     "id": "water-7",
-    "nome": "Water 7 e Enies Lobby",
-    "episodios": "207 a 325",
+    "nome": "Water 7",
     "mar": "Grand Line",
-    "resumo": "A melhor saga para muita gente. O bando quase se desfaz, o Going Merry chega ao fim e a tripulação declara guerra ao Governo Mundial por causa da Robin."
+    "resumo": "Na cidade dos carpinteiros navais, o bando descobre que o Going Merry não tem mais conserto, o que gera uma briga séria e a saída temporária de Usopp. Ao mesmo tempo, o prefeito Iceburg sofre um atentado, Franky aparece e Robin some após se entregar à organização secreta CP9."
+  },
+  {
+    "id": "enies-lobby",
+    "nome": "Enies Lobby",
+    "mar": "Grand Line",
+    "resumo": "Os Chapéus de Palha invadem a ilha judicial do Governo Mundial para resgatar Robin. Luffy declara guerra oficial ao Governo, estreia o Gear 2 e o Gear 3 contra Rob Lucci, e o bando escapa de um Buster Call antes da despedida emocionante do Going Merry."
+  },
+  {
+    "id": "pos-enies-lobby",
+    "nome": "Pós-Enies Lobby",
+    "mar": "Grand Line",
+    "resumo": "De volta a Water 7, Franky constrói o Thousand Sunny e se junta ao bando, enquanto Usopp pede desculpas e retorna. O avô de Luffy, Monkey D. Garp, revela quem é o pai de Luffy (Dragon), e o mundo assiste ao duelo decisivo entre Ace e Barba Negra."
   },
   {
     "id": "thriller-bark",
     "nome": "Thriller Bark",
-    "episodios": "326 a 384",
     "mar": "Grand Line",
-    "resumo": "Um navio-ilha assombrado, sombras roubadas e a entrada do Brook. Fecha com uma das cenas mais lembradas do Zoro."
+    "resumo": "O bando fica preso em um navio-ilha assombrado governado pelo Shichibukai Gecko Moria, que rouba sombras para criar zumbis. Eles enfrentam o gigante Oars, recrutam o músico esqueleto Brook e sobrevivem à chegada de Bartholomew Kuma graças ao sacrifício de Zoro."
   },
   {
-    "id": "guerra-do-topo",
-    "nome": "Guerra do Topo",
-    "episodios": "385 a 516",
+    "id": "sabaody",
+    "nome": "Arquipélago de Sabaody",
     "mar": "Grand Line",
-    "resumo": "A tripulação é separada, Luffy invade a maior prisão do mundo e a história desemboca na guerra entre a Marinha e o Barba Branca. É o ponto em que a série muda de tom."
+    "resumo": "Na porta de entrada para o Novo Mundo, o bando conhece os Supernovas (como Law e Kid) e Silvers Rayleigh. Após Luffy socar um Dragão Celestial para defender um amigo, o Almirante Kizaru e os Pacifistas atacam, e Kuma separa toda a tripulação pelo mundo."
+  },
+  {
+    "id": "amazon-lily",
+    "nome": "Amazon Lily",
+    "mar": "Calm Belt",
+    "resumo": "Luffy cai sozinho na ilha das guerreiras Kuja, onde homens são proibidos. Ele conquista a confiança e o coração da Shichibukai Boa Hancock e descobre pelo jornal que seu irmão Ace será executado pela Marinha em poucos dias."
+  },
+  {
+    "id": "impel-down",
+    "nome": "Impel Down",
+    "mar": "Calm Belt",
+    "resumo": "Com ajuda de Hancock, Luffy invade a prisão submarina de segurança máxima para salvar Ace. Ele quase morre para o veneno de Magellan, é salvo por Ivankov e lidera a maior fuga da história da prisão ao lado de Jinbe, Crocodile, Buggy e Bon Clay."
+  },
+  {
+    "id": "marineford",
+    "nome": "Marineford",
+    "mar": "Grand Line",
+    "resumo": "A Guerra do Topo. Barba Branca leva toda a sua frota contra a Marinha e os Shichibukai para resgatar Ace, com Luffy caindo do céu no meio da batalha. O conflito termina de forma trágica com as mortes de Ace e Barba Branca, a ascensão do Barba Negra e Shanks encerrando a guerra."
+  },
+  {
+    "id": "pos-guerra",
+    "nome": "Pós-Guerra",
+    "mar": "Grand Line",
+    "resumo": "Destruído pela perda de Ace, Luffy relembra sua infância com Ace e Sabo. Com ajuda de Jinbe e Rayleigh, ele decide que o bando ainda não está pronto para o Novo Mundo e envia uma mensagem secreta (3D2Y) para que todos treinem por dois anos."
+  },
+  {
+    "id": "retorno-a-sabaody",
+    "nome": "Retorno a Sabaody",
+    "mar": "Grand Line",
+    "resumo": "Dois anos depois, os Chapéus de Palha se reencontram mais fortes, com novos visuais e domínio de Haki. Após desmascarar impostores e destruir Pacifistas com um único golpe, eles mergulham rumo ao fundo do mar."
   },
   {
     "id": "ilha-dos-homens-peixe",
     "nome": "Ilha dos Homens-Peixe",
-    "episodios": "517 a 574",
     "mar": "Novo Mundo",
-    "resumo": "Depois de dois anos treinando, o bando se reúne e desce para o fundo do mar. A saga trata de racismo e de ódio herdado entre povos."
+    "resumo": "A 10 mil metros abaixo do oceano, o bando protege o Reino Ryugu do golpe de Hody Jones. O arco aprofunda o passado de Fisher Tiger e da Rainha Otohime, revela que Shirahoshi é a Arma Ancestral Poseidon e inicia a rivalidade direta de Luffy com a Big Mom."
+  },
+  {
+    "id": "punk-hazard",
+    "nome": "Punk Hazard",
+    "mar": "Novo Mundo",
+    "resumo": "A primeira ilha do Novo Mundo, dividida entre fogo e gelo após o duelo de Akainu e Aokiji. O bando encontra Kin'emon e Momonosuke, enfrenta o cientista Caesar Clown e firma a aliança histórica entre Luffy e Trafalgar Law para derrubar o Imperador Kaido."
   },
   {
     "id": "dressrosa",
     "nome": "Dressrosa",
-    "episodios": "575 a 746",
     "mar": "Novo Mundo",
-    "resumo": "Aliança com o Law contra o Doflamingo, numa ilha inteira construída em cima de uma mentira. É longa e tem muita gente em cena ao mesmo tempo."
+    "resumo": "Para destruir a fábrica de frutas artificiais SMILE, o bando invade o reino controlado por Doflamingo. Luffy reencontra Sabo vivo, estreia o Gear 4 para vencer Doflamingo, descobre o passado trágico de Law e Corazon e forma a Grande Frota do Chapéu de Palha."
+  },
+  {
+    "id": "zou",
+    "nome": "Zou",
+    "mar": "Novo Mundo",
+    "resumo": "Em uma ilha nas costas de um elefante milenar, o bando conhece a Tribo Mink e descobre os segredos dos Road Poneglyphs para chegar a Laugh Tale. O grupo se divide: parte vai para Wano, enquanto Luffy parte para resgatar Sanji, levado pela família Vinsmoke."
   },
   {
     "id": "whole-cake",
-    "nome": "Zou e Whole Cake Island",
-    "episodios": "747 a 889",
+    "nome": "Ilha Whole Cake",
     "mar": "Novo Mundo",
-    "resumo": "Sanji é levado de volta para a família que ele abandonou, e o resgate vira um confronto com a Imperatriz Big Mom. Muita coisa sobre o passado do cozinheiro."
+    "resumo": "Luffy invade o território da Imperatriz Big Mom para impedir o casamento arranjado de Sanji com Pudding. O arco revela o passado traumático de Sanji, traz o duelo lendário de Luffy contra Katakuri e marca a entrada oficial de Jinbe no bando."
+  },
+  {
+    "id": "levely",
+    "nome": "Levely",
+    "mar": "Red Line",
+    "resumo": "Reis de todo o mundo se reúnem em Mary Geoise. O sistema dos Shichibukai é abolido, o Exército Revolucionário invade a Terra Santa para resgatar Kuma, o Rei Cobra é assassinado e o misterioso soberano secreto do mundo, Imu, é revelado."
   },
   {
     "id": "wano",
     "nome": "País de Wano",
-    "episodios": "890 a 1085",
     "mar": "Novo Mundo",
-    "resumo": "A saga mais longa do anime: um país fechado, dois Imperadores de uma vez e as respostas sobre a fruta do Luffy. É também a de melhor animação."
+    "resumo": "Em uma nação fechada de samurais oprimida há 20 anos por Kaido e Orochi, Luffy lidera uma aliança gigantesca no Ataque a Onigashima. Kid e Law derrotam a Big Mom, Luffy desperta o Gear 5 para vencer Kaido e ascende ao posto de Imperador do Mar."
   },
   {
     "id": "egghead",
     "nome": "Egghead",
-    "episodios": "1086 em diante",
     "mar": "Novo Mundo",
-    "resumo": "A saga final. Uma ilha do futuro, o cientista Vegapunk e o passado do mundo começando a vir à tona."
+    "resumo": "Na ilha futurista do Dr. Vegapunk, o bando enfrenta a CP0, os Serafins, o Almirante Kizaru e todos os Cinco Anciões. Vegapunk transmite ao mundo inteiro segredos do Século Perdido e o passado trágico de Kuma e Bonney vem à tona."
+  },
+  {
+    "id": "elbaf",
+    "nome": "Elbaf",
+    "mar": "Novo Mundo",
+    "resumo": "Resgatados pelos Piratas Guerreiros Gigantes, os Chapéus de Palha finalmente chegam à lendária terra dos gigantes. O bando reencontra Jaguar D. Saul, conhece o temido Príncipe Loki acorrentado no Submundo e se aproxima dos segredos finais do mundo."
   }
 ]
