@@ -1,4 +1,4 @@
-# Rota do Mugiwara
+# Chapéu de Palha
 
 Site-guia de One Piece feito em Python com Flask.
 Projeto final do curso Python Pro.

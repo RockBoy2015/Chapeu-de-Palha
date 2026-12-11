@@ -1,4 +1,4 @@
-"""Rota do Mugiwara — guia de One Piece para quem quer começar.
+"""Chapéu de Palha — guia de One Piece para quem quer começar.
 
 Projeto final do curso Python Pro.
 
